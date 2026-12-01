@@ -2050,6 +2050,11 @@
       "status": "success",
       "tried_at": "2026-11-17T04:01:18Z",
       "note": "ok"
+    },
+    "DFTEATOP": {
+      "status": "success",
+      "tried_at": "2026-12-01T14:25:01Z",
+      "note": "ok"
     }
   }
 }
