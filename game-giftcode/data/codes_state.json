@@ -2060,6 +2060,21 @@
       "status": "success",
       "tried_at": "2026-12-05T14:15:30Z",
       "note": "ok"
+    },
+    "DFRISINGFORCE": {
+      "status": "success",
+      "tried_at": "2026-12-12T07:44:42Z",
+      "note": "ok"
+    },
+    "DFAMMO4468": {
+      "status": "success",
+      "tried_at": "2026-12-12T07:44:44Z",
+      "note": "ok"
+    },
+    "DFTRBS1186": {
+      "status": "success",
+      "tried_at": "2026-12-12T07:44:46Z",
+      "note": "ok"
     }
   }
 }
